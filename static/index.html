@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Parking</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="auth" hidden>
+  <div class="card">
+    <div class="logo">P</div>
+    <h1>Smart Parking</h1><p>Find a slot in seconds.</p>
+    <div class="tabs"><button type="button" id="tabLogin" class="on">Log in</button><button type="button" id="tabSignup">Sign up</button></div>
+    <form id="authForm">
+      <input id="name" placeholder="Username" autocomplete="username" required>
+      <input id="password" type="password" placeholder="Password (min 6 characters)" autocomplete="current-password" required>
+      <button class="primary" id="authBtn">Log in</button>
+    </form>
+    <p id="authMsg" class="error" role="alert"></p>
+  </div>
+</section>
+<div id="app" hidden>
+  <header><strong>🅿️ Smart Parking</strong><span id="who"></span><button type="button" id="logout">Log out</button></header>
+  <main>
+    <div class="hero"><h2>Park smarter, not longer</h2><p id="rates"></p></div>
+    <section class="stats">
+      <div><b id="free">-</b>Free slots</div><div><b id="used">-</b>Occupied</div><div><b id="total">-</b><span id="totalLabel">Total spent</span></div>
+    </section>
+    <form id="form" class="panel">
+      <input id="plate" placeholder="Vehicle number e.g. KA01AB1234" required>
+      <select id="type"><option value="car">Car</option><option value="bike">Bike</option></select>
+      <button class="primary" value="park">Park</button><button value="checkout">Check out</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <h3>Live slot map</h3><p class="legend"><i class="g"></i>Free <i class="r"></i>Occupied <i class="b"></i>Yours</p>
+    <div id="slots"></div>
+    <h3>Recent check-outs</h3>
+    <div class="panel scroll"><table><thead><tr><th>Vehicle</th><th>Slot</th><th>Left at</th><th>Fee</th></tr></thead><tbody id="history"></tbody></table></div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

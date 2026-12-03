@@ -1,0 +1,18 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;min-height:100vh}
+input,select,button{padding:13px 16px;border-radius:10px;border:1px solid #334155;font:inherit;background:#0f172a;color:#e2e8f0}
+button{cursor:pointer;background:#334155}.primary{background:linear-gradient(135deg,#6366f1,#06b6d4);border:0;color:#fff;font-weight:700}
+#auth{min-height:100vh;display:grid;place-items:center;padding:16px;background:radial-gradient(circle at 20% 20%,#4338ca,transparent 50%),radial-gradient(circle at 80% 80%,#0e7490,transparent 50%)}
+.card{width:100%;max-width:380px;background:#1e293b;padding:28px;border-radius:20px;text-align:center;box-shadow:0 20px 50px #0008}
+.logo{width:60px;height:60px;margin:auto;border-radius:16px;display:grid;place-items:center;font-size:2rem;font-weight:800;background:linear-gradient(135deg,#6366f1,#06b6d4)}
+.tabs{display:flex;gap:8px;margin:16px 0}.tabs button{flex:1}.tabs .on{background:#e2e8f0;color:#0f172a;font-weight:700}
+#authForm{display:grid;gap:10px}.error{color:#fca5a5;min-height:1.2em}
+header{display:flex;gap:12px;align-items:center;padding:14px 20px;background:#1e293b}header span{margin-left:auto}
+main{max-width:860px;margin:auto;padding:16px}.hero{padding:28px;border-radius:18px;background:linear-gradient(135deg,#4338ca,#0e7490)}.hero h2{margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stats div{background:#1e293b;padding:16px 8px;border-radius:14px;text-align:center}.stats b{display:block;font-size:1.8rem;color:#67e8f9}
+.panel{background:#1e293b;border-radius:14px;padding:14px}#form{display:flex;flex-wrap:wrap;gap:8px}#plate{flex:1;min-width:200px}
+#msg{min-height:1.4em;font-weight:600;color:#86efac}#msg.error{color:#fca5a5}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px}.g{background:#15803d}.r{background:#b91c1c}.b{background:#2563eb}
+#slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
+.slot{background:#15803d;border:0;color:#fff;font-size:.85rem;padding:16px 4px;transition:transform .15s}.slot:hover{transform:translateY(-3px)}.slot.busy{background:#b91c1c}.slot.mine{background:#2563eb}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{padding:9px;text-align:left;border-bottom:1px solid #334155}
